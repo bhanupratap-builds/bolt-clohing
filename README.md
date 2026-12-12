@@ -1,2 +1,2 @@
 # bolt-clohing
-a cloth brand
+a cloth brand.
